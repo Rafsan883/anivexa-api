@@ -1,0 +1,8 @@
+name = "anivexa-api"
+main = "index.js"
+compatibility_date = "2026-10-05"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CACHE_ENABLED = "true"
+PROXY_ALLOWED_HOSTS = "flixcloud.cc,*.flixcloud.cc,forestcdn.top,*.forestcdn.top"
